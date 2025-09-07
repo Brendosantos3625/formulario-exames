@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<script>
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener("click", function(e) {
+      e.preventDefault();
+      document.querySelector(this.getAttribute("href"))
+        .scrollIntoView({
+          behavior: "smooth",
+          block: "start"
+        });
+    });
+  });
+</script>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tavares Perfumes</title>
+    <meta name="description" content="Perfumes originais, femininos,masculinos e unissex"
+        content="Perfumes originais, femininos, masculinos e unissex. Envio rápido e parcelamento.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Loja Essenza</h1>
+        <p>Perfumes originais com entrega rápida</p>
+    </header>
+
+    <!-- Banner com vídeo -->
+    <section class="banner">
+        <video src="./img/perfumeVideo.mp4" autoplay muted></video>
+        <div class="banner-texto">
+            <h2>Seu perfume, sua assinatura</h2>
+            <p>Fragrâncias importadas e nacionais para todas as ocasiões.</p>
+            <a href="#produtos" class="btn">Ver produtos</a>
+        </div>
+    </section>
+
+    <!-- Vantagens -->
+    <section>
+        <h2>Por que comprar conosco?</h2>
+        <ul>
+            <li>Produtos 100% originais</li>
+            <li>Envio rápido para todo o Brasil</li>
+            <li>Até 6x sem juros</li>
+        </ul>
+    </section>
+
+    <!-- Categorias -->
+    <section id="categorias">
+        <h2>Categorias</h2>
+        <p>
+            <a href="#">Femininos</a> •
+            <a href="#">Masculinos</a> •
+            <a href="#">Unissex</a>
+        </p>
+    </section>
+
+    <!-- Produtos -->
+    <section id="produtos">
+        <h2>Destaques</h2>
+        <div class="produtos">
+            <article>
+
+                <img src="./img/elegance.webp" alt="perfume elegance">
+                <h3>Perfume Elegance 100ml</h3>
+                <p>Aroma floral sofisticado para ocasiões especiais.</p>
+                <a href="#" class="btn">Comprar</a>
+            </article>
+            <article>
+                <img src="./img/urban.webp" alt="perfume urban">
+                <h3>Perfume Urban 100ml</h3>
+                <p>Notas cítricas e amadeiradas para o dia a dia.</p>
+                <a href="#" class="btn">Comprar</a>
+            </article>
+         
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section>
+        <h2>Sobre nós</h2>
+        <p>Desde 2016 oferecemos perfumes originais, sempre com qualidade e confiança.</p>
+    </section>
+
+    <!-- Depoimentos -->
+    <section>
+        <h2>O que dizem nossos clientes</h2>
+        <blockquote>"Chegou rápido e o perfume é maravilhoso!" – Marina</blockquote>
+        <blockquote>"Atendimento excelente e produto original." – Diego</blockquote>
+    </section>
+
+    <!-- Newsletter -->
+    <section>
+        <h2>Receba novidades</h2>
+        <form>
+            <input type="email" placeholder="Seu e-mail" required>
+            <button type="submit" class="btn">Cadastrar</button>
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>© 2025 Loja Essenza • Todos os direitos reservados</p>
+        <p><a href="#">Política de Trocas</a> • <a href="#">Contato</a></p>
+    </footer>
+
+</body>
+
+</html>
